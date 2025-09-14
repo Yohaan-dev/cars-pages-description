@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Landing Page</title>
+</head>
+
+<body>
+    <!-- Header Section -->
+    <Header class="header">
+        <div class="container relative mx-auto px-6">
+            <!-- Flex Container -->
+            <div class="flex items-center justify-between">
+                <!-- Logo Section -->
+                <div class="pt-2 mb-10">
+                    <img src="images/Black Flat Illustrative Car Rental Service Logo.png" alt="logo" class="w-36 h-36">
+                </div>
+                <!-- Navigation Menu -->
+                <div class="hidden md:flex space-x-6">
+                    <a href="index.html"
+                        class="text-white uppercase text-lg hover:underline underline-offset-4">Home</a>
+                    <a href="about.html"
+                        class="text-white uppercase text-lg hover:underline underline-offset-4">About</a>
+                    <a href="contacts.html"
+                        class="text-white uppercase text-lg hover:underline underline-offset-4">Contacts</a>
+                    <a href="services.html"
+                        class="text-white uppercase text-lg hover:underline underline-offset-4">Services</a>
+                </div>
+                <!-- Call-To-Action Button -->
+                <a href="#"
+                    class="hidden md:block text-white p-1 px-5 uppercase text-lg bg-blue-950 hover:bg-blue-300 baseline rounded-md">Log
+                    In</a>
+                <!-- Hamburger Icon -->
+                <button id="menu-btn" class="hamburger block md:hidden outline:none">
+                    <span class="hamburger-top"></span>
+                    <span class="hamburger-middle"></span>
+                    <span class="hamburger-bottom"></span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden">
+            <div id="menu"
+                class="absolute flex-col items-center hidden space-y-6 mt-10 py-6 font-bold bg-slate-400 rounded-md left-6 right-6 drop-shadow-md w-auto self-center">
+                <a href="index.html" class="text-white uppercase text-lg hover:underline underline-offset-4">Home</a>
+                <a href="about.html" class="text-white uppercase text-lg hover:underline underline-offset-4">About</a>
+                <a href="contacts.html"
+                    class="text-white uppercase text-lg hover:underline underline-offset-4">Contacts</a>
+                <a href="services.html"
+                    class="text-white uppercase text-lg hover:underline underline-offset-4">Services</a>
+            </div>
+        </div>
+    </Header>
+    <!-- Features Section -->
+    <section class="features">
+        <!-- Flex Container -->
+        <div class="container flex flex-col text-center mx-auto px-4 space-y-4 my-12 md:space-y-0 md:flex-row">
+            <!-- Whats Difference -->
+            <div class="flex flex-col space-y-2 md:w-1/2">
+                <h2 class="max-w-md text-2xl font-bold text-center md:text-left">Enabling Difference In Our Company.
+                </h2>
+                <p class="max-w-sm text-md text-center md:text-left">Lorem ipsum dolor sit amet consectetur adipisicing
+                    elit. Sint quo, deleniti vitae odit facere nisi deserunt corporis repellat maiores eius eum, labore
+                    tempore perspiciatis. Itaque, aliquam eum animi adipisci ad laborum asperiores veniam consequuntur
+                    corporis voluptas quia eos recusandae sequi?</p>
+            </div>
+            <!-- Numbered List -->
+            <div class="flex flex-col space-y-8 md:w-1/2">
+                <!-- List Item 1 -->
+                <div class="flex flex-col space-y-2 md:space-y-0 md:space-x-2 md:flex-row">
+                    <!-- Heading -->
+                    <div class="rounded-l-full bg-slate-300 text-black md:bg-transparent">
+                        <div class=" flex items-center space-x-2">
+                            <div class="px-4 py-2 rounded-full bg-slate-400 text-black md:py-1">01</div>
+                            <h1 class="text-base font-bold md:hidden mb:mb-4">Track Progress</h1>
+                        </div>
+                    </div>
+                    <div>
+                        <h1 class="hidden font-bold mb-4 text-lg md:block">Track Progress</h1>
+                        <p class="text-md">Lorem, ipsum dolor sit amet consectetur adipisicing elit. A deserunt fugit
+                            quae
+                            commodi
+                            architecto, rem similique animi. Voluptate corporis, ex consectetur voluptas expedita
+                            molestiae deserunt rem consequatur, inventore illo nobis nesciunt repellendus soluta
+                            assumenda? Molestias eveniet cum magnam quidem in.</p>
+                    </div>
+                </div>
+                <!-- List Item 2 -->
+                <div class="flex flex-col space-y-2 md:space-y-0 md:space-x-2 md:flex-row">
+                    <!-- Heading -->
+                    <div class="rounded-l-full bg-slate-300 text-black md:bg-transparent">
+                        <div class=" flex items-center space-x-2">
+                            <div class="px-4 py-2 rounded-full bg-slate-400 text-black md:py-1">02</div>
+                            <h1 class="text-base font-bold md:hidden mb:mb-4">Get The Information</h1>
+                        </div>
+                    </div>
+                    <div>
+                        <h1 class="hidden font-bold mb-4 text-lg md:block">Get The Information</h1>
+                        <p class="text-md">Lorem, ipsum dolor sit amet consectetur adipisicing elit. A deserunt fugit
+                            quae
+                            commodi
+                            architecto, rem similique animi. Voluptate corporis, ex consectetur voluptas expedita
+                            molestiae deserunt rem consequatur, inventore illo nobis nesciunt repellendus soluta
+                            assumenda? Molestias eveniet cum magnam quidem in.</p>
+                    </div>
+                </div>
+                <!-- List Item 3 -->
+                <div class="flex flex-col space-y-2 md:space-y-0 md:space-x-2 md:flex-row">
+                    <!-- Heading -->
+                    <div class="rounded-l-full bg-slate-300 text-black md:bg-transparent">
+                        <div class=" flex items-center space-x-2">
+                            <div class="px-4 py-2 rounded-full bg-slate-400 text-black md:py-1">03</div>
+                            <h1 class="text-base font-bold md:hidden mb:mb-4">Have The Preview</h1>
+                        </div>
+                    </div>
+                    <div>
+                        <h1 class="hidden font-bold mb-4 text-lg md:block">Have The Preview</h1>
+                        <p class="text-md">Lorem, ipsum dolor sit amet consectetur adipisicing elit. A deserunt fugit
+                            quae
+                            commodi
+                            architecto, rem similique animi. Voluptate corporis, ex consectetur voluptas expedita
+                            molestiae deserunt rem consequatur, inventore illo nobis nesciunt repellendus soluta
+                            assumenda? Molestias eveniet cum magnam quidem in.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer 1 -->
+    <footer class="footer">
+        <!-- Flex Container -->
+        <div
+            class="container flex flex-col md:flex-row space-y-12 md:space-y-0 md:space-x-4 justify-between text-center px-4 mx-auto my-12">
+            <!-- Footer Header & Logos-->
+            <div class="flex flex-col items-center space-y-4">
+                <img src="images/logo-white.svg" alt="">
+                <div class="flex items-center space-x-3">
+                    <a href="/pinterest.com"><img src="images/icon-pinterest.svg" alt=""></a>
+                    <a href="/facebook.com"><img src="images/icon-facebook.svg" alt=""></a>
+                    <a href="/instagram.com"><img src="images/icon-instagram.svg" alt=""></a>
+                    <a href="/twitter.com"><img src="images/icon-twitter.svg" alt=""></a>
+                    <a href="/youtube.com"><img src="images/icon-youtube.svg" alt=""></a>
+                </div>
+            </div>
+            <!-- Pricing Lists -->
+            <div class="flex flex-col space-y-3">
+                <p>Pricing</p>
+                <p>About Us</p>
+                <p>Products</p>
+                <p>Community</p>
+            </div>
+            <div class="flex flex-col space-y-3">
+                <p>Pricing</p>
+                <p>About Us</p>
+                <p>Products</p>
+                <p>Community</p>
+            </div>
+            <!-- Form Input-->
+            <div>
+                <form class="flex flex-col md:flex-row items-center space-y-3 md:space-y-0 space-x-2">
+                    <input class="px-6 py-3 rounded-full outline-none" type="text" name="text"
+                        placeholder="Enter Your Details">
+                    <div class="px-4 py-2 rounded-full bg-slate-400 text-black">GO</div>
+                </form>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer 2 -->
+    <div class="border-t border-white">
+        <p class="text-center my-4">Copyright &copy; 2025 All Rights Reserved.</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

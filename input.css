@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+    background-color: rgb(2, 2, 32); 
+    color: #fff;
+    overflow-x: hidden;
+}
+.header {
+    background-image: url('../images/keith-misner-h0Vxgz5tyXA-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: screen;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.header .hero {
+    text-shadow: 3px 3px 16px rgba(0,0,0,1);
+    color: #fff;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    position: relative;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+    position: absolute;
+    top: 2;
+    left: 0;
+    width: 24px;
+    height: 2px;
+    background: #f4f4f4;
+    transform: rotate(0);
+    transition: all 0.5s;
+}
+
+.hamburger-middle {
+    transform: translateY(7px);
+}
+
+.hamburger-bottom {
+    transform: translateY(14px);
+}
+
+.open {
+    transform: rotate(90deg);
+    transform: translateY(0px);
+}
+
+.open .hamburger-top {
+    transform: rotate(45deg) translateY(6px) translate(6px);
+}
+
+.open .hamburger-middle {
+    display: none;
+}
+
+.open .hamburger-bottom {
+    transform: rotate(-45deg) translateY(6px) translate(-6px);
+}
