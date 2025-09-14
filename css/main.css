@@ -814,6 +814,14 @@ video {
   align-self: center;
 }
 
+.overscroll-none {
+  overscroll-behavior: none;
+}
+
+.overscroll-x-none {
+  overscroll-behavior-x: none;
+}
+
 .rounded-full {
   border-radius: 9999px;
 }
